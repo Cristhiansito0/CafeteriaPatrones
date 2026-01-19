@@ -36,7 +36,7 @@ namespace CafeteriaPatrones
                 {
                     bool leche = false, chocolate = false, shot = false;
 
-                    if (op == "1" || op == "2") // bebidas
+                    if (op == "1" || op == "2") 
                     {
                         leche = PreguntarSi("¿Agregar leche? (+$0.50) [s/n]: ");
                         chocolate = PreguntarSi("¿Agregar chocolate? (+$0.75) [s/n]: ");
@@ -47,7 +47,7 @@ namespace CafeteriaPatrones
                     var producto = facade.PedirProducto(op, leche, chocolate, shot);
 
                     carrito.Add(producto);
-                    Console.WriteLine($"\n✅ Agregado al carrito: {producto.GetNombre()}  (${producto.GetPrecio():0.00})");
+                    Console.WriteLine($"\nAgregado al carrito: {producto.GetNombre()}  (${producto.GetPrecio():0.00})");
                 }
                 else if (op == "4")
                 {
